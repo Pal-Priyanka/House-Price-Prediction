@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.env
+*.egg-info/
+output.txt
+metrics.txt
+results.txt
+get_metrics.py
